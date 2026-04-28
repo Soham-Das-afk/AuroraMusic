@@ -1,5 +1,5 @@
 discord.py>=2.6.4
-yt-dlp>=2026.02.04
+yt-dlp>=2026.3.17
 spotipy>=2.25.1
 redis>=7.1.0
 python-dotenv>=1.0.1
